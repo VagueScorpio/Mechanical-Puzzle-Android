@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "ch2_03_spark_of_life",
+  "chapter": 2,
+  "order": 3,
+  "title": "Spark of Life",
+  "description": "Unbond Earth-Water ore, calcify into Salt, invoke Animismus, and bond Vitae to Mors.",
+  "targetProductCount": 6,
+  "allowedMechanisms": ["ARM_1", "ARM_2", "ARM_3", "PISTON", "TRACK"],
+  "allowedGlyphs": ["BONDING", "UNBONDING", "CALCIFICATION", "ANIMISMUS"],
+  "reagents": [
+    {
+      "id": "reagent_mineral",
+      "atoms": [
+        { "id": "m1", "element": "EARTH", "offset": { "q": 0, "r": 0 } },
+        { "id": "m2", "element": "WATER", "offset": { "q": 1, "r": 0 } }
+      ],
+      "bonds": [
+        { "fromAtomId": "m1", "toAtomId": "m2", "type": "SINGLE" }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "product_essence_pair",
+      "atoms": [
+        { "id": "v1", "element": "VITAE", "offset": { "q": 0, "r": 0 } },
+        { "id": "m1", "element": "MORS", "offset": { "q": 1, "r": 0 } }
+      ],
+      "bonds": [
+        { "fromAtomId": "v1", "toAtomId": "m1", "type": "SINGLE" }
+      ]
+    }
+  ],
+  "chamberWalls": []
+}

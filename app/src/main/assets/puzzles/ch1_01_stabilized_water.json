@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "ch1_01_stabilized_water",
+  "chapter": 1,
+  "order": 1,
+  "title": "Stabilized Water",
+  "description": "Bond two Water atoms into a stable dimer.",
+  "targetProductCount": 6,
+  "allowedMechanisms": ["ARM_1", "ARM_2", "PISTON", "TRACK"],
+  "allowedGlyphs": ["BONDING"],
+  "reagents": [
+    {
+      "id": "reagent_water",
+      "atoms": [
+        { "id": "a1", "element": "WATER", "offset": { "q": 0, "r": 0 } }
+      ],
+      "bonds": []
+    }
+  ],
+  "products": [
+    {
+      "id": "product_water_dimer",
+      "atoms": [
+        { "id": "p1", "element": "WATER", "offset": { "q": 0, "r": 0 } },
+        { "id": "p2", "element": "WATER", "offset": { "q": 1, "r": 0 } }
+      ],
+      "bonds": [
+        { "fromAtomId": "p1", "toAtomId": "p2", "type": "SINGLE" }
+      ]
+    }
+  ],
+  "chamberWalls": []
+}

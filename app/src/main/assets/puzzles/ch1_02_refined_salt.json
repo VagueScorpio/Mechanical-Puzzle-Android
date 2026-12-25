@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "ch1_02_refined_salt",
+  "chapter": 1,
+  "order": 2,
+  "title": "Refined Salt",
+  "description": "Calcify Fire and Earth into neutral Salt, then bond them together.",
+  "targetProductCount": 6,
+  "allowedMechanisms": ["ARM_1", "ARM_2", "ARM_3", "PISTON", "TRACK"],
+  "allowedGlyphs": ["BONDING", "CALCIFICATION"],
+  "reagents": [
+    {
+      "id": "reagent_fire",
+      "atoms": [
+        { "id": "f1", "element": "FIRE", "offset": { "q": 0, "r": 0 } }
+      ],
+      "bonds": []
+    },
+    {
+      "id": "reagent_earth",
+      "atoms": [
+        { "id": "e1", "element": "EARTH", "offset": { "q": 0, "r": 0 } }
+      ],
+      "bonds": []
+    }
+  ],
+  "products": [
+    {
+      "id": "product_salt_pair",
+      "atoms": [
+        { "id": "s1", "element": "SALT", "offset": { "q": 0, "r": 0 } },
+        { "id": "s2", "element": "SALT", "offset": { "q": 1, "r": 0 } }
+      ],
+      "bonds": [
+        { "fromAtomId": "s1", "toAtomId": "s2", "type": "SINGLE" }
+      ]
+    }
+  ],
+  "chamberWalls": []
+}

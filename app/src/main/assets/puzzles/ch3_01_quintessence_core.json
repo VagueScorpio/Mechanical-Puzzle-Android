@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "ch3_01_quintessence_core",
+  "chapter": 3,
+  "order": 1,
+  "title": "Quintessence Core",
+  "description": "Unify Air, Fire, Water, and Earth into pure Quintessence.",
+  "targetProductCount": 6,
+  "allowedMechanisms": ["ARM_1", "ARM_2", "ARM_3", "ARM_6", "PISTON", "TRACK", "ELEMENTAL_WHEEL"],
+  "allowedGlyphs": ["BONDING", "CALCIFICATION", "DUPLICATION", "UNIFICATION", "DISPOSAL"],
+  "reagents": [
+    {
+      "id": "reagent_air",
+      "atoms": [{ "id": "a1", "element": "AIR", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    },
+    {
+      "id": "reagent_fire",
+      "atoms": [{ "id": "f1", "element": "FIRE", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    },
+    {
+      "id": "reagent_water",
+      "atoms": [{ "id": "w1", "element": "WATER", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    },
+    {
+      "id": "reagent_earth",
+      "atoms": [{ "id": "e1", "element": "EARTH", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    }
+  ],
+  "products": [
+    {
+      "id": "product_quintessence",
+      "atoms": [{ "id": "q1", "element": "QUINTESSENCE", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    }
+  ],
+  "chamberWalls": []
+}

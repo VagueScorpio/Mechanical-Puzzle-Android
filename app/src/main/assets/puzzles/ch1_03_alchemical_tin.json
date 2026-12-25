@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "ch1_03_alchemical_tin",
+  "chapter": 1,
+  "order": 3,
+  "title": "Alchemical Tin",
+  "description": "Use Quicksilver on a Glyph of Projection to promote Lead into Tin.",
+  "targetProductCount": 6,
+  "allowedMechanisms": ["ARM_1", "ARM_2", "ARM_3", "PISTON", "TRACK"],
+  "allowedGlyphs": ["BONDING", "CALCIFICATION", "PROJECTION"],
+  "reagents": [
+    {
+      "id": "reagent_lead",
+      "atoms": [
+        { "id": "l1", "element": "LEAD", "offset": { "q": 0, "r": 0 } }
+      ],
+      "bonds": []
+    },
+    {
+      "id": "reagent_quicksilver",
+      "atoms": [
+        { "id": "q1", "element": "QUICKSILVER", "offset": { "q": 0, "r": 0 } }
+      ],
+      "bonds": []
+    }
+  ],
+  "products": [
+    {
+      "id": "product_tin",
+      "atoms": [
+        { "id": "t1", "element": "TIN", "offset": { "q": 0, "r": 0 } }
+      ],
+      "bonds": []
+    }
+  ],
+  "chamberWalls": []
+}

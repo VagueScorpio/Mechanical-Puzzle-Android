@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "ch3_02_alchemists_vault",
+  "chapter": 3,
+  "order": 2,
+  "title": "Alchemist's Vault",
+  "description": "Inside a walled chamber, disperse Quintessence and bond Air with Water while disposing of Fire and Earth.",
+  "targetProductCount": 6,
+  "allowedMechanisms": ["ARM_1", "ARM_2", "ARM_3", "ARM_6", "PISTON", "TRACK"],
+  "allowedGlyphs": ["BONDING", "DISPERSION", "DISPOSAL", "CALCIFICATION"],
+  "reagents": [
+    {
+      "id": "reagent_quintessence",
+      "atoms": [{ "id": "q1", "element": "QUINTESSENCE", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    }
+  ],
+  "products": [
+    {
+      "id": "product_mist",
+      "atoms": [
+        { "id": "p1", "element": "AIR", "offset": { "q": 0, "r": 0 } },
+        { "id": "p2", "element": "WATER", "offset": { "q": 1, "r": 0 } }
+      ],
+      "bonds": [
+        { "fromAtomId": "p1", "toAtomId": "p2", "type": "SINGLE" }
+      ]
+    }
+  ],
+  "chamberWalls": [
+    { "q": -4, "r": 0 },
+    { "q": -4, "r": 1 },
+    { "q": -4, "r": 2 },
+    { "q": 4, "r": -2 },
+    { "q": 4, "r": -1 },
+    { "q": 4, "r": 0 }
+  ]
+}

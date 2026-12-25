@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "ch1_04_aether_trident",
+  "chapter": 1,
+  "order": 4,
+  "title": "Aether Trident",
+  "description": "Assemble a central Salt atom bonded to Air, Water, and Fire using Multi-Bonding.",
+  "targetProductCount": 6,
+  "allowedMechanisms": ["ARM_1", "ARM_2", "ARM_3", "PISTON", "TRACK"],
+  "allowedGlyphs": ["BONDING", "MULTI_BONDING", "CALCIFICATION"],
+  "reagents": [
+    {
+      "id": "reagent_air",
+      "atoms": [{ "id": "a1", "element": "AIR", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    },
+    {
+      "id": "reagent_water",
+      "atoms": [{ "id": "w1", "element": "WATER", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    },
+    {
+      "id": "reagent_fire",
+      "atoms": [{ "id": "f1", "element": "FIRE", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    }
+  ],
+  "products": [
+    {
+      "id": "product_trident",
+      "atoms": [
+        { "id": "c", "element": "SALT", "offset": { "q": 0, "r": 0 } },
+        { "id": "p_air", "element": "AIR", "offset": { "q": 1, "r": 0 } },
+        { "id": "p_water", "element": "WATER", "offset": { "q": -1, "r": 1 } },
+        { "id": "p_fire", "element": "FIRE", "offset": { "q": 0, "r": -1 } }
+      ],
+      "bonds": [
+        { "fromAtomId": "c", "toAtomId": "p_air", "type": "SINGLE" },
+        { "fromAtomId": "c", "toAtomId": "p_water", "type": "SINGLE" },
+        { "fromAtomId": "c", "toAtomId": "p_fire", "type": "SINGLE" }
+      ]
+    }
+  ],
+  "chamberWalls": []
+}

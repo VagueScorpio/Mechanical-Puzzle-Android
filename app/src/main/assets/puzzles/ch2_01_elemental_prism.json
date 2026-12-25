@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "ch2_01_elemental_prism",
+  "chapter": 2,
+  "order": 1,
+  "title": "Elemental Prism",
+  "description": "Use the Elemental Wheel and Glyph of Duplication to imprint Air and Fire onto Salt.",
+  "targetProductCount": 6,
+  "allowedMechanisms": ["ARM_1", "ARM_2", "ARM_3", "PISTON", "TRACK", "ELEMENTAL_WHEEL"],
+  "allowedGlyphs": ["BONDING", "DUPLICATION", "CALCIFICATION"],
+  "reagents": [
+    {
+      "id": "reagent_salt",
+      "atoms": [{ "id": "s1", "element": "SALT", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    }
+  ],
+  "products": [
+    {
+      "id": "product_prism_pair",
+      "atoms": [
+        { "id": "p1", "element": "AIR", "offset": { "q": 0, "r": 0 } },
+        { "id": "p2", "element": "FIRE", "offset": { "q": 1, "r": 0 } }
+      ],
+      "bonds": [
+        { "fromAtomId": "p1", "toAtomId": "p2", "type": "SINGLE" }
+      ]
+    }
+  ],
+  "chamberWalls": []
+}

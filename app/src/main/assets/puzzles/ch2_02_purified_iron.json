@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "ch2_02_purified_iron",
+  "chapter": 2,
+  "order": 2,
+  "title": "Purified Iron",
+  "description": "Purify Lead pairs into Tin, then Tin pairs into Iron.",
+  "targetProductCount": 6,
+  "allowedMechanisms": ["ARM_1", "ARM_2", "ARM_3", "ARM_6", "PISTON", "TRACK"],
+  "allowedGlyphs": ["BONDING", "PURIFICATION"],
+  "reagents": [
+    {
+      "id": "reagent_lead",
+      "atoms": [{ "id": "l1", "element": "LEAD", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    }
+  ],
+  "products": [
+    {
+      "id": "product_iron",
+      "atoms": [{ "id": "i1", "element": "IRON", "offset": { "q": 0, "r": 0 } }],
+      "bonds": []
+    }
+  ],
+  "chamberWalls": []
+}

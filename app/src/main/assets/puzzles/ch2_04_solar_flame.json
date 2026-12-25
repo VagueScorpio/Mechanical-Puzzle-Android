@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "ch2_04_solar_flame",
+  "chapter": 2,
+  "order": 4,
+  "title": "Solar Flame",
+  "description": "Strip away excess Salt via Disposal and forge a Triplex-bonded Fire triangle.",
+  "targetProductCount": 6,
+  "allowedMechanisms": ["ARM_1", "ARM_2", "ARM_3", "ARM_6", "PISTON", "TRACK"],
+  "allowedGlyphs": ["TRIPLEX_BONDING", "UNBONDING", "DISPOSAL"],
+  "reagents": [
+    {
+      "id": "reagent_cinder",
+      "atoms": [
+        { "id": "f1", "element": "FIRE", "offset": { "q": 0, "r": 0 } },
+        { "id": "s1", "element": "SALT", "offset": { "q": 1, "r": 0 } }
+      ],
+      "bonds": [
+        { "fromAtomId": "f1", "toAtomId": "s1", "type": "SINGLE" }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "product_solar_triad",
+      "atoms": [
+        { "id": "f1", "element": "FIRE", "offset": { "q": 0, "r": 0 } },
+        { "id": "f2", "element": "FIRE", "offset": { "q": 1, "r": 0 } },
+        { "id": "f3", "element": "FIRE", "offset": { "q": 0, "r": 1 } }
+      ],
+      "bonds": [
+        { "fromAtomId": "f1", "toAtomId": "f2", "type": "TRIPLEX" },
+        { "fromAtomId": "f2", "toAtomId": "f3", "type": "TRIPLEX" },
+        { "fromAtomId": "f3", "toAtomId": "f1", "type": "TRIPLEX" }
+      ]
+    }
+  ],
+  "chamberWalls": []
+}
