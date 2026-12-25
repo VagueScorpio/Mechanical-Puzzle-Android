@@ -1,0 +1,4 @@
+# Copy to cloud-sync.properties (gitignored) when configuring production cloud saves
+GAME_SERVICES_PROJECT_ID=000000000000
+DRIVE_OAUTH_CLIENT_ID=REPLACE_WITH_OAUTH_CLIENT_ID.apps.googleusercontent.com
+DEFAULT_CLOUD_PROVIDER=OFFLINE
