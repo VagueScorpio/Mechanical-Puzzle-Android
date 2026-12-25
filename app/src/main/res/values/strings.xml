@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mechanical Puzzle</string>
+    <!-- Replace with your Play Console Game Services Project ID in local/production builds -->
+    <string name="game_services_project_id">000000000000</string>
+</resources>
